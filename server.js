@@ -1,5 +1,5 @@
 const express = require('express');
-const sqlite3 = require('better-sqlite3-multiple-ciphers');
+const db = sqlite3('./clientes.db');
 const bodyParser = require('body-parser');
 const cors = require('cors');
 
